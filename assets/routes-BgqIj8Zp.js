@@ -1,0 +1,1 @@
+import{d as e,r as t}from"./index-PGnA0nAB.js";function n(n,r=``,i){if(n===`notes`&&r)return t(`/notes/`+r+`/`);if(n===`about`||n===`notes`)return t(e(`/`+n+`/`,i));let a=i?i+`/`:``;return t(`/`+a+n+`/`+(r?r+`/`:``))}export{n as t};

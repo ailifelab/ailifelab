@@ -1,0 +1,17 @@
+var e=`<h3>1. Instalación</h3>
+<p>Descarga <strong>0.3.2</strong> para Mac, iPhone y iPad del <a href="https://apps.apple.com/app/id6825691856">App Store</a>. La disponibilidad depende de la región. El 4 de noviembre de 2026 figuraba en EE. UU. y Hong Kong y no aparecía en China continental.</p>
+<p>En Mac también puedes descargar el DMG <strong>0.3.3 (12)</strong> y SHA-256 de <a href="https://github.com/ailifelab/InkEngine/releases/tag/v0.3.3">GitHub Releases</a>. Verifica los archivos, abre el DMG y arrastra la app a Aplicaciones. Cierra la versión anterior y respalda los documentos importantes antes de actualizar.</p>
+<p>El <strong>IPA para iOS 0.3.3 (9) sin firmar</strong> no se instala directamente. Vuelve a firmar toda la app y el código integrado con tu identidad válida de Apple y perfil correspondiente. Consulta la <a href="https://github.com/ailifelab/InkEngine/blob/main/Docs/Installation.md">guía oficial</a>. El código fuente no incluye las credenciales del autor.</p>
+<h3>2. Abre, edita y guarda</h3>
+<p>En Mac abre (⌘O) o crea (⌘N), edita y guarda (⌘S) o usa Guardar como. En móvil accede desde documentos locales, historial o importación. En GitHub 0.3.3 para Mac y iPad, las pestañas, vistas paralelas, clones y ventanas comparten texto e historial de deshacer, con selección, desplazamiento y posición de lectura independientes. Guarda manualmente en Mac y iPad, que crean borradores automáticos de recuperación. El iPhone guarda automáticamente un documento a la vez. Haz copias de los originales antes de editar. El historial no es una copia independiente.</p>
+<h3>3. Escucha</h3>
+<p>Comprueba el documento activo. En modo lectura, pulsa el botón inferior para reproducir o pausar. Toca una línea para empezar allí. Usa la navegación por párrafos y la velocidad para textos largos. Revisa la voz generada.</p>
+<h3>4. Elige voz y pronunciación</h3>
+<p>En More → Font and Speech Settings elige modelo y una de sus voces. ZipVoice ofrece Serena y Dylan. El sistema usa voces instaladas. Añade correcciones de nombres y lugares.</p>
+<p>GitHub Mac 0.3.3 (12) elimina Qwen y su menú. Migra la selección anterior a ZipVoice y usa la voz del sistema si falta el modelo. Esto solo describe ese instalador, sin presuponer cambios en App Store 0.3.2 ni iOS (9).</p>
+<h3>5. Idioma, marcadores y sincronización</h3>
+<p>En More → Language, ajustes de voz o el menú Language de Mac, elige sistema, chino simplificado, tradicional o inglés. Se conservan los documentos, posición y voz. Marca fragmentos para volver a ellos.</p>
+<p>Inicia la sincronización cercana, permite la red local, compara ambos códigos y confirma antes de elegir elementos. Vincula solo equipos de confianza. Revocar la confianza conserva lo transferido. También puedes compartir o importar mediante el sistema.</p>
+<h3>6. Limpieza y versiones</h3>
+<p>Quitar entradas del historial puede conservar el original. Limpiar la caché de Mac puede borrar definitivamente documentos privados sin guardar del ámbito seleccionado que carezcan de archivo externo y referencias de carpeta. Se conserva el activo. Guarda lo necesario primero.</p>
+<p>El espacio de trabajo descrito corresponde a GitHub 0.3.3, con Mac (12) e iOS (9 sin firmar), independiente del App Store 0.3.2. Capturas públicas de ejemplo del editor y lector de Mac 0.3.3 (9) y ajustes de voz (12). <a href="https://github.com/ailifelab/InkEngine">Documentación completa</a>.</p>`;export{e as default};
