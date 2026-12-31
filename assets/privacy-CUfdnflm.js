@@ -1,0 +1,19 @@
+var e=`<p>Vigente desde el 27 de septiembre de 2026 para FrameDir 1.0 en iOS y iPadOS. AILife Lab mantiene esta política. Las funciones dependen de la versión publicada en el App Store.</p>
+<p>El tratamiento es principalmente local. No operamos servidores que reciban proyectos, imágenes de cámara o voz. La app no incluye rastreadores publicitarios ni servicios de análisis.</p>
+<h3>1. Información tratada en el dispositivo</h3>
+<ul>
+<li><strong>Proyectos y equipos.</strong> Los nombres de proyectos, detalles de escenas, posiciones y nombres de cámaras, identificadores Bluetooth y nombres de redes wifi recientes permiten recuperar proyectos y reconectar equipos.</li>
+<li><strong>Vídeo y marcas.</strong> Las señales locales pueden incluir audio. Se muestran en pantalla y se almacenan brevemente en memoria. Cada marca guarda una imagen y clips, posiblemente con audio, de las cámaras activas. Puede incluir hora, posición y código de tiempo disponible de cámara o señal.</li>
+<li><strong>Notas de voz.</strong> Con permiso y la función activa, los servicios de Apple transcriben localmente. La app no guarda la grabación original del micrófono en un archivo de audio ni la sube a nuestros servidores. Según los ajustes, puede guardar el texto como nota del proyecto. El dispositivo puede descargar recursos lingüísticos de Apple.</li>
+<li><strong>Credenciales wifi.</strong> Solo si lo eliges se guarda la contraseña en el llavero del dispositivo. De las credenciales wifi, la base de datos del proyecto solo guarda el nombre de la red. Al conectar una cámara compatible por indicación tuya, la app le envía localmente el nombre y la contraseña necesarios.</li>
+</ul>
+<h3>2. Permisos</h3>
+<p>Bluetooth detecta y conecta cámaras. La red local permite recibir vistas previas RTMP o nativas e intercambiar comandos. El micrófono solo se utiliza al activar notas de voz. El nombre de la red actual evita tener que volver a escribirlo. Puedes revocar permisos en Ajustes y perder funciones asociadas.</p>
+<h3>3. Intercambio y terceros</h3>
+<p>La app no nos envía el contenido local de forma automática ni lo remite automáticamente a anunciantes. Al compartir una marca, el archivo puede incluir notas, horas, nombres de cámaras y direcciones RTMP. El destinatario o servicio elegido aplica sus propias condiciones. Revisa el archivo y el destino, especialmente si la dirección contiene una clave de emisión.</p>
+<p>Los componentes de código abierto para protocolos de cámaras facilitan conexiones locales sin crear un canal de subida a servidores nuestros. Los servicios del sistema, el App Store y las copias de seguridad de Apple se rigen por sus políticas.</p>
+<h3>4. Conservación, eliminación y seguridad</h3>
+<p>Los proyectos, registros de equipos, transcripciones y archivos de marcas locales no caducan automáticamente. Puedes eliminar marcas, notas de voz y equipos guardados en la app. Borrar una marca elimina sus imágenes y clips. Desinstalar borra los datos de la app. Gestiona las exportaciones y copias de seguridad en sus destinos.</p>
+<p>Las contraseñas guardadas voluntariamente están protegidas por el llavero de iOS y quedan fuera de los proyectos. Desactiva el guardado para esa red y conecta con esa opción para eliminar la entrada. La desinstalación por sí sola puede no borrarla.</p>
+<h3>5. Contacto y cambios</h3>
+<p>Para consultas sobre privacidad o eliminación local, escribe a <a href="mailto:sherardchina@gmail.com">sherardchina@gmail.com</a>. Si incorporamos servicios en la nube, análisis u otros tratamientos, actualizaremos esta política y la información de privacidad del App Store y ofreceremos opciones o solicitaremos consentimiento cuando corresponda.</p>`;export{e as default};

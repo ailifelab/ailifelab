@@ -1,0 +1,14 @@
+var e=`<p>Luma Portrait is a native photo and portrait editor for Mac and iPad. Organize a project, select images, develop color, retouch individual people, make local adjustments and export finished photographs in one workspace.</p>
+<h3>Take each photo to a result you like</h3>
+<ul>
+<li><strong>Non-destructive projects:</strong> organize ratings and retouch flags, save adjustments and masks with undo/redo support, and keep edited results separate from original photographs.</li>
+<li><strong>Color workspace:</strong> lighting, white balance, levels, curves, color editing and balance, presets and LUTs, with local layers and opacity controls.</li>
+<li><strong>Individual portrait adjustments:</strong> detect people after consent to on-device person analysis, then adjust skin, tone and available facial/body controls separately. Controls are disabled when reliable detection is unavailable.</li>
+<li><strong>Detail and creative tools:</strong> liquify, healing, clone stamp, brushes, crop, editable text and imported overlays.</li>
+<li><strong>Color Expert:</strong> choose a reference locally, compare before and after, adjust strength and apply editable layers. Reuse a reference for batch color transfer.</li>
+<li><strong>Original-resolution output:</strong> export JPEG, PNG or 16-bit TIFF while keeping the project and editable settings.</li>
+</ul>
+<p>Manual editing and local Color Expert transfer do not require remote AI. The development build also includes optional AI-assisted reference editing. You enable the assistant and choose and configure a local or external service. After explicit consent for the actual service endpoint, it can send relevant text, editing context, and function-specific preview, reference or diagnostic images. Validated edits are performed by local tools and can be undone.</p>
+<p>The current local development build is <strong>1.2 (2026102605)</strong>. The accepted Mac baseline is <strong>1.1 (2026102604)</strong>; iPad retains the earlier <strong>1.0 (2026102501)</strong> baseline. These local builds are not App Store release versions. As of <strong>4 November 2026</strong>, no public download listing was found in the China or US App Store.</p>
+<p>The current project supports <strong>macOS 15.6 or later and iPadOS 18.6 or later</strong>, with no iPhone version. This website does not currently offer a verified public download link.</p>
+<p>The existing privacy notice on this website expressly applies to the older <strong>1.0 (2026102302)</strong> build and does not fully describe the AI paths added in <strong>1.2</strong>. For development builds, review the app&#x27;s consent prompt for the actual service endpoint; some diagnostic images may include photo content outside the current crop. You choose the external service and should verify its terms with that provider. This website makes no promises about unverified provider practices.</p>`;export{e as default};

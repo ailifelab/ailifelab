@@ -1,0 +1,14 @@
+var e=`<p>Versión 1.0, vigente desde el 8 de octubre de 2026 y reorganizada el 23 de octubre de 2026. Publicación y soporte de AILife Lab. Contacto por correo electrónico en <a href="mailto:sherardchina@gmail.com">sherardchina@gmail.com</a>.</p>
+<h3>1. Comunicación local y destinatarios</h3>
+<p>RidgeCall funciona sin cuenta, servidor de comunicación del desarrollador, publicidad, análisis ni SDK de seguimiento. El desarrollador no recibe conversaciones, fotos, vídeos ni identidad del dispositivo a través de la app.</p>
+<p>Al activar conexiones cercanas se comparten el alias y la identidad pública del dispositivo para detección y autenticación. Los miembros aprobados reciben datos de la comunidad y la voz, texto, fotos o clips mudos que envíes. Los equipos pueden retransmitir tráfico cifrado de otros miembros.</p>
+<h3>2. Permisos y opciones</h3>
+<p>El micrófono transmite mientras pulsas para hablar, sin guardar grabaciones. La cámara captura contenido y el selector del sistema solo entrega lo elegido. La red local permite detectar y conectar dispositivos cercanos. Desactivar conexiones o revocar permisos en Ajustes afecta a las funciones correspondientes.</p>
+<h3>3. Almacenamiento y eliminación</h3>
+<p>Las preferencias son locales. El llavero guarda claves de identidad y credenciales de la comunidad. Una base local registra identificadores de paquetes para rechazar repeticiones. El historial ocupa una caché limitada en memoria que puedes vaciar en Ajustes. La vista previa y preparación de archivos pueden generar temporales que se eliminan tras su uso.</p>
+<p>Salir elimina las credenciales guardadas de la comunidad. Desinstalar puede conservar la identidad del llavero. Borrar el historial local no elimina copias ajenas. Las copias de seguridad del sistema, las copias que compartas y los servicios de Apple dependen del sistema o servicio correspondiente.</p>
+<h3>4. Límites de seguridad</h3>
+<p>Se usan enlaces cifrados autenticados y mensajes de comunidad cifrados. Compara los códigos en persona antes de aprobar. El cifrado no impide que los destinatarios vean, copien o guarden lo recibido ni garantiza seguridad en equipos perdidos o vulnerados.</p>
+<h3>5. Soporte, menores y cambios</h3>
+<p>Usamos tu correo y los datos voluntarios para atender consultas. Evita enviar conversaciones, claves de identidad o credenciales. Puedes solicitar que eliminemos la correspondencia bajo nuestro control salvo registros exigidos por ley.</p>
+<p>La app no es una comunidad pública de contenidos infantiles. Los tutores deben orientar a los menores al elegir destinatarios. Los cambios de tratamiento se reflejarán en la app, la política web y la información de privacidad de la tienda, con aviso y autorización cuando proceda.</p>`;export{e as default};

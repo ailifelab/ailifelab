@@ -1,0 +1,14 @@
+var e=`<p>Version: 1.0. Original effective date: October 8, 2026. Notice reorganized October 23, 2026. Publisher and support: AILife Lab. Contact: <a href="mailto:sherardchina@gmail.com">sherardchina@gmail.com</a>.</p>
+<h3>1. Local communication and recipients</h3>
+<p>RidgeCall has no account, developer-operated communication server, advertising, analytics or tracking SDK. The developer does not receive your conversations, photos, videos or device identity through the app.</p>
+<p>When nearby connections are enabled, your nickname and public device identity are shared with nearby devices for discovery and authentication. Approved members receive community information and the voice, text, photos or silent clips you send. Devices may also relay encrypted traffic for other members.</p>
+<h3>2. Permissions and choices</h3>
+<p>The microphone sends intercom audio while you hold to talk; recordings are not saved. The camera is used for media you capture, and the system photo picker supplies only selected items. Local-network access discovers and connects nearby devices. You may turn nearby connections off or revoke permissions in system Settings, affecting the related functions.</p>
+<h3>3. Storage and deletion</h3>
+<p>Preferences stay on the device. Identity keys and saved community credentials use Keychain. A local replay-protection database stores packet identifiers to reject repeated traffic. Message history uses a bounded memory cache that can be cleared in Settings. Media preview and preparation may use temporary files, removed after use.</p>
+<p>Leaving a community clears its saved credentials. Uninstalling does not guarantee deletion of Keychain device identity. Clearing local history cannot delete copies on other members&#x27; devices. System backups, deliberately shared copies and Apple services are managed by the corresponding system or service.</p>
+<h3>4. Security limits</h3>
+<p>Communication uses authenticated encrypted links and encrypted community messages. Compare identity codes in person before approval. Recipients can view and copy what you send. Encryption does not prevent a recipient from saving content or guarantee safety after a device is lost or compromised.</p>
+<h3>5. Support, minors and changes</h3>
+<p>When you email support, your address and voluntarily provided information are used to handle the request. Do not send conversations, identity keys or community credentials. You may request deletion of support correspondence we control, except legally required records.</p>
+<p>The app is not a public content community for children. Guardians should guide minors in choosing recipients. Changes to data handling will be reflected in the app, website policy and store privacy information, with notice and authorization where applicable.</p>`;export{e as default};

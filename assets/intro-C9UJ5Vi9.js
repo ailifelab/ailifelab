@@ -1,0 +1,13 @@
+var e=`<p>Ink Engine brings text editing, reading and offline speech together. Listen after writing to help notice repetition, long sentences and awkward phrasing.</p>
+<ul>
+<li>Open and edit original local files on Mac; manage and read local documents and folders on iPhone / iPad.</li>
+<li>Work with plain text, Markdown and common code/data text formats, using chapters, bookmarks and reading-position recovery.</li>
+<li>Use system speech or bundled ZipVoice Serena / Dylan voices, with per-model speed settings and custom pronunciation corrections.</li>
+<li>Move documents through system sharing, import or user-initiated nearby-device sync without a cloud account.</li>
+<li>Version 0.3.2 adds Simplified Chinese, Traditional Chinese, English and system-following interface language options.</li>
+</ul>
+<p><strong>0.3.2</strong> is available on the <a href="https://apps.apple.com/app/id6825691856">App Store</a> for Mac, iPhone and iPad. As of 2026-11-04, the US and Hong Kong stores return this version; the mainland China lookup returns no listing. Availability depends on the storefront.</p>
+<p>The <a href="https://github.com/ailifelab/InkEngine/releases/tag/v0.3.3">GitHub Mac installer</a> is <strong>0.3.3 (build 12)</strong> for Apple silicon and <strong>macOS 26+</strong>, with Developer ID signing and Apple notarization. It fixes immediate editor theme updates and removes Qwen, retaining ZipVoice and system speech. GitHub also provides an <strong>unsigned iOS 0.3.3 (build 9) IPA</strong> for <strong>iOS / iPadOS 26+</strong>. Installation requires full re-signing with your own valid Apple signing identity and matching provisioning profile. GitHub and App Store releases are independent; features and versions depend on the distribution you choose.</p>
+<p>In GitHub 0.3.3, Mac and iPad support tabs, side-by-side split views, cloned views and multiple windows, with manual saves and automatic recovery drafts. iPhone uses a single-document interface with autosave. This workspace description does not establish the same capabilities for App Store 0.3.2.</p>
+<p>This site&#x27;s privacy notice retains version <strong>2026-10-15</strong>; its Mac Qwen description applies to older versions. GitHub Mac 0.3.3 (build 12) removes Qwen; current speech options are the bundled offline ZipVoice engine and system speech.</p>
+<p>Original source uses the <strong>MIT License</strong>; third-party components retain their licenses.</p>`;export{e as default};
